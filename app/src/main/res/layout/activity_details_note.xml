@@ -6,7 +6,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="?android:attr/colorBackground">
-    <!-- CORRECTION 1 : Utilise le fond automatique (Blanc jour / Noir nuit) -->
 
     <!-- AppBar pour le titre et le bouton retour standard -->
     <com.google.android.material.appbar.AppBarLayout
@@ -50,7 +49,6 @@
                     android:text="12 Janvier 2024"
                     android:textColor="?android:attr/textColorSecondary"
                     android:textSize="14sp"/>
-                <!-- CORRECTION 2 : Gris standard automatique -->
 
                 <!-- Badge de priorité -->
                 <androidx.cardview.widget.CardView
@@ -86,7 +84,6 @@
                 android:textSize="28sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="24dp"/>
-            <!-- CORRECTION 3 : Noir jour / Blanc nuit -->
 
             <!-- IMAGE AJOUTÉE (Pour rappel de l'étape précédente) -->
             <ImageView
@@ -103,7 +100,6 @@
                 android:layout_height="1dp"
                 android:background="?android:attr/listDivider"
                 android:layout_marginBottom="24dp"/>
-            <!-- CORRECTION 4 : Séparateur standard -->
 
             <!-- Contenu (Description) -->
             <TextView
@@ -114,7 +110,6 @@
                 android:textColor="?android:attr/textColorPrimary"
                 android:textSize="16sp"
                 android:lineSpacingExtra="6dp"/>
-            <!-- CORRECTION 5 : Noir jour / Blanc nuit -->
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

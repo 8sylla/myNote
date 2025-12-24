@@ -52,7 +52,7 @@ public class NoteListActivity extends AppCompatActivity {
         });
     }
 
-    // Astuce Pro : Rafraîchir la liste au retour de l'écran d'ajout
+    // Rafraîchir la liste au retour de l'écran d'ajout
     @Override
     protected void onResume() {
         super.onResume();

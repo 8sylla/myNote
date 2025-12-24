@@ -38,12 +38,10 @@ dependencies {
     testImplementation libs.junit
     androidTestImplementation libs.ext.junit
     androidTestImplementation libs.espresso.core
-    // Les bases (déjà souvent là par défaut)
     implementation libs.appcompat.v161
     implementation libs.material.v1110 // INDISPENSABLE pour le design
     implementation libs.constraintlayout.v214
 
-    // Pour gérer les images (bonus demandé par le PDF pour la galerie/caméra)
     implementation libs.glide
     annotationProcessor libs.compiler
 }

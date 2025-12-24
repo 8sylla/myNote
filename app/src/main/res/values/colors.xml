@@ -5,7 +5,7 @@
     <color name="colorPrimaryVariant">#3700B3</color>
     <color name="colorAccent">#03DAC5</color>
 
-    <!-- Priorités (ça reste fixe) -->
+    <!-- Priorités -->
     <color name="priority_high">#E53935</color>
     <color name="priority_medium">#FB8C00</color>
     <color name="priority_low">#43A047</color>

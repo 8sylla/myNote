@@ -1,0 +1,32 @@
+<resources>
+    <!-- Informations Générales -->
+    <string name="app_name">MyNotes</string>
+
+    <!-- Écran Liste (NoteListActivity) -->
+    <string name="title_my_notes">Mes Notes</string>
+    <string name="desc_add_note">Ajouter une nouvelle note</string>
+
+    <!-- Écran Ajout (AddNoteActivity) -->
+    <string name="title_new_note">Nouvelle Note</string>
+    <string name="hint_title">Titre de la note</string>
+    <string name="hint_description">Contenu détaillé de votre note...</string>
+    <string name="label_priority">Niveau de priorité</string>
+    <string name="btn_add_photo">Joindre une photo</string>
+    <string name="btn_save">Enregistrer la note</string>
+
+    <!-- Messages d'erreur et Toast -->
+    <string name="error_title_required">Le titre est obligatoire</string>
+    <string name="msg_note_saved">Note enregistrée avec succès !</string>
+    <string name="msg_error_load">Erreur lors du chargement de la note</string>
+
+    <!-- Écran Détails (DetailsNoteActivity) -->
+    <string name="title_details">Détails</string>
+    <string name="label_created_at">Créé le : </string>
+
+    <!-- Priorités (Utilisées dans le Spinner) -->
+    <!-- Note : Pour un Spinner simple en Java, on utilise souvent un Array,
+         mais ici on garde les strings simples pour correspondre à votre code Java -->
+    <string name="prio_high">Haute</string>
+    <string name="prio_medium">Moyenne</string>
+    <string name="prio_low">Basse</string>
+</resources>

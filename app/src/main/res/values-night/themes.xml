@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MyNotes" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+
+        <!-- 1. Marque (Souvent plus douce la nuit) -->
+        <item name="colorPrimary">#BB86FC</item>
+        <item name="colorSecondary">#03DAC5</item>
+
+        <!-- 2. AUTOMATISATION : Définir les surfaces pour la NUIT -->
+
+        <!-- Le fond de l'écran (Noir presque total) -->
+        <item name="android:colorBackground">#121212</item>
+
+        <!-- La couleur des Cartes (Gris foncé - Elevation) -->
+        <item name="colorSurface">#1E1E1E</item>
+
+        <!-- La couleur du Texte sur les cartes (Blanc) -->
+        <item name="colorOnSurface">#FFFFFF</item>
+
+        <!-- La couleur du Texte général (Blanc) -->
+        <item name="android:textColorPrimary">#FFFFFF</item>
+    </style>
+</resources>

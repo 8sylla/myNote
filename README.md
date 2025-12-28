@@ -71,12 +71,3 @@ com.mynotes
 2.  Ouvrir le projet dans **Android Studio**.
 3.  Laisser Gradle synchroniser les dépendances.
 4.  Lancer sur un émulateur ou un appareil physique (Min SDK : 24).
-
----
-
-## 👨‍💻 Auteur
-
-**Votre Nom**
-*   [LinkedIn](https://www.linkedin.com/in/8sylla)
-
-
